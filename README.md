@@ -9,17 +9,17 @@ While the logic behind a BMI calculator is mathematically simple, this project r
 
 ## Key Concepts Applied
 This script demonstrates the implementation of fundamental programming concepts:
-- **User Input Handling:** Capturing data via 'input()'.
-- **Type Conversion (Casting):** Managing data types by converting strings to floats ('float()') for mathematical operations.
-- **Control Flow:** Using 'if', 'elif', and 'else' statements to categorize the result.
-- **Mathematical Logic:** Implementing the BMI formula: 'weight / (height^2)'.
+- **User Input Handling:** Capturing data via `input()`.
+- **Type Conversion (Casting):** Managing data types by converting strings to floats (`float()`) for mathematical operations.
+- **Control Flow:** Using `if`, `elif`, and `else` statements to categorize the result.
+- **Mathematical Logic:** Implementing the BMI formula: `weight / (height^2)`.
 - **String Formatting:** Presenting the output clearly to the user.
 
 ## How to Run
 1. Ensure you have Python installed on your machine.
-2. Clone this repository or download the '.py' file.
+2. Clone this repository or download the `.py` file.
 3. Run the script in your terminal:
-   '''bash
+   ```bash
    python bmi_calculator.py
 
 Follow the prompts to enter your weight (kg) and height (m).
