@@ -25,5 +25,4 @@ This script demonstrates the implementation of fundamental programming concepts:
 Follow the prompts to enter your weight (kg) and height (m).
 
 
-Created by Clara Cordero
-LinkedIn Profile [https://www.linkedin.com/in/clara-eugenia-cordero-s%C3%A1nchez-25a08036a/]
+Created by Clara Cordero [https://www.linkedin.com/in/clara-eugenia-cordero-s%C3%A1nchez-25a08036a/]
